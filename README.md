@@ -1,6 +1,7 @@
 # FlixDiscover
-
-A Netflix-style Movie Discovery App built with Next.js, fetching live data from the TMDB API.
+deployed-> https://movie-finder-tirth.vercel.app/
+A  Movie Discovery App built with Next.js, fetching live data from the TMDB API.
+assignment for- flowlaunch
 
 ## Features
 
