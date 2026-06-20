@@ -1,66 +1,25 @@
 # FlixDiscover
 
-A Netflix-style Movie Discovery App built with Next.js, fetching live data from the TMDB API.
+Deployed at https://movie-finder-tirth.vercel.app/
+
+## Assignment – FlowLaunch Full‑Stack Intern
+
+*Build a modern, responsive movie‑discovery web app using the TMDB API. The project demonstrates proficiency with Next.js (App Router), server‑less API routes, Tailwind CSS, and client‑side state management (favorites, watch‑later, recent history).*
 
 ## Features
 
-- Browse popular movies in a responsive grid
-- Search by title with debounced live results
-- Filter by genre, release year, and language
-- Sort by Trending, Top Rated, or New Releases
-- Favorites list with red heart badges
-- Watch Later watchlist
-- Recently Viewed history (localStorage)
-- Movie detail modal with "More Like This" section
-- Serverless API proxy — TMDB key never exposed client-side
+- Browse popular movies in a responsive grid layout
+- Search movies by title with debounced live results
+- Filter movies by genre, release year, and language
+- Sort options: Trending, Top Rated, New Releases
+- Add/Remove movies from **Favorites** (heart badge)
+- Add/Remove movies from **Watch Later** list
+- Persist favorites, watch‑later, and recently viewed history via `localStorage`
+- Detailed movie modal with **More Like This** recommendations
+- Server‑less API proxy (`/api/tmdb`) keeping the TMDB API key server‑side only
+- Optimised image loading using Next.js `Image` with proper `sizes` attributes
+- Dark‑mode friendly UI with Tailwind CSS and smooth micro‑animations
 
-## Getting Started
+---
 
-### 1. Clone the repo
-
-```bash
-git clone https://github.com/tirth1356/movie-finder-tirth.git
-cd movie-finder-tirth
-```
-
-### 2. Install dependencies
-
-```bash
-npm install
-```
-
-### 3. Set up environment variables
-
-Copy the example file and add your TMDB API key:
-
-```bash
-cp .env.example .env.local
-```
-
-Get a free API key at [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api).
-
-### 4. Run locally
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-## Deploy to Vercel
-
-1. Push the repo to GitHub
-2. Import the project at [vercel.com/new](https://vercel.com/new)
-3. Add the environment variable in Vercel Dashboard:
-   - **Key:** `TMDB_API_KEY`
-   - **Value:** your TMDB API key
-4. Click **Deploy**
-
-> **Note:** The API key is kept server-side only via the `/api/tmdb` serverless route — it is never bundled into client JavaScript.
-
-## Tech Stack
-
-- **Framework:** Next.js 16 (App Router)
-- **Styling:** Tailwind CSS v4
-- **API:** [The Movie Database (TMDB)](https://www.themoviedb.org/)
-- **Storage:** localStorage (favorites, watchlist, recently viewed)
+*Explore the live app at the link above.*
