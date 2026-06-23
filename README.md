@@ -1,6 +1,5 @@
 # FlixDiscover
-
-> **Live Demo →** https://movie-finder-tirth.vercel.app/
+**Live Demo →** https://movie-finder-tirth.vercel.app/
 
 ## Assignment – FlowLaunch Full‑Stack Intern
 
